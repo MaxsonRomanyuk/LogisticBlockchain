@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - Blockchain Logistics</title>
+    <link rel="stylesheet" href="~/css/site.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <header class="header">
+        <nav class="navbar">
+            <a class="navbar-brand" href="/">Blockchain Logistics</a>
+            <button class="navbar-toggler" type="button" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="navbar-collapse">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Blockchain">Цепочка блоков</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Blockchain/Create">Добавить блок</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Home/About">О проекте</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        @RenderBody()
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 Blockchain Logistics. Все права защищены.</p>
+        <p>Свяжитесь с нами: <a href="mailto:support@blockchainlogistics.com">support@blockchainlogistics.com</a></p>
+    </footer>
+    <script>
+        document.querySelector('.navbar-toggler').addEventListener('click', function () {
+            const navbarCollapse = document.querySelector('.navbar-collapse');
+            navbarCollapse.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

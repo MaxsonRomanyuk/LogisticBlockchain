@@ -1,0 +1,38 @@
+﻿@model List<blockchain.Models.Block>
+
+@{
+    ViewBag.Title = "Цепочка блоков";
+}
+
+<h2>Цепочка блоков</h2>
+
+<a href="/Blockchain/Create" class="btn btn-primary mb-4">Добавить новый блок</a>
+
+<div class="blockchain-scroll">
+    @foreach (var block in Model)
+    {
+        <div class="block-card">
+            <h3>Блок #@block.Id</h3>
+            <p class="long-text"><strong>Хэш предыдущего блока:</strong> @block.PreviousHash</p>
+            <p><strong>Временная метка:</strong> @block.Timestamp.ToString("yyyy-MM-dd HH:mm:ss")</p>
+
+            <!-- Отображение транзакции -->
+            <h4>Транзакция:</h4>
+            <div class="transaction-card">
+                <p><strong>Идентификатор транзакции:</strong> @block.Transaction.Id</p>
+                <p><strong>Идентификатор продукта:</strong> @block.Transaction.ProductIdentifier</p>
+                <p><strong>Описание:</strong> @block.Transaction.Description</p>
+                <p><strong>Происхождение:</strong> @block.Transaction.Origin</p>
+                <p><strong>Вес:</strong> @block.Transaction.Weight</p>
+                <p><strong>Объем:</strong> @block.Transaction.Volume</p>
+                <p><strong>Параметры безопасности:</strong> @block.Transaction.SafetyParameters</p>
+                <p><strong>Статус:</strong> @block.Transaction.Status</p>
+                <p><strong>Детали передвижения:</strong> @block.Transaction.MovementDetails</p>
+                <p><strong>Документация:</strong> @block.Transaction.Documentation</p>
+                <p><strong>Способ доставки:</strong> @block.Transaction.DeliveryMethod</p>
+                <p><strong>Транспортная компания:</strong> @block.Transaction.TransportCompany</p>
+                <p><strong>Участники:</strong> @block.Transaction.Participants</p>
+            </div>
+        </div>
+    }
+</div>

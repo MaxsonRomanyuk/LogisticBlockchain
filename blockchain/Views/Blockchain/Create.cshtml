@@ -1,0 +1,76 @@
+﻿@model blockchain.Models.Block
+
+@{
+    ViewBag.Title = "Добавить блок";
+}
+
+<h2>Добавить новый блок</h2>
+
+<form asp-action="Create">
+    <div class="form-group">
+        <label asp-for="Transaction.ProductIdentifier" class="control-label">Идентификатор продукта</label>
+        <input asp-for="Transaction.ProductIdentifier" class="form-control" />
+        <span asp-validation-for="Transaction.ProductIdentifier" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Transaction.Description" class="control-label">Описание товара</label>
+        <input asp-for="Transaction.Description" class="form-control" />
+        <span asp-validation-for="Transaction.Description" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Transaction.Origin" class="control-label">Происхождение товара</label>
+        <input asp-for="Transaction.Origin" class="form-control" />
+        <span asp-validation-for="Transaction.Origin" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Transaction.Weight" class="control-label">Вес товара</label>
+        <input asp-for="Transaction.Weight" class="form-control" />
+        <span asp-validation-for="Transaction.Weight" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Transaction.Volume" class="control-label">Объем товара</label>
+        <input asp-for="Transaction.Volume" class="form-control" />
+        <span asp-validation-for="Transaction.Volume" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Transaction.SafetyParameters" class="control-label">Параметры безопасности</label>
+        <input asp-for="Transaction.SafetyParameters" class="form-control" />
+        <span asp-validation-for="Transaction.SafetyParameters" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Transaction.Status" class="control-label">Статус перевозки</label>
+        <input asp-for="Transaction.Status" class="form-control" />
+        <span asp-validation-for="Transaction.Status" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Transaction.MovementDetails" class="control-label">Детали передвижения</label>
+        <input asp-for="Transaction.MovementDetails" class="form-control" />
+        <span asp-validation-for="Transaction.MovementDetails" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Transaction.Documentation" class="control-label">Документация</label>
+        <input asp-for="Transaction.Documentation" class="form-control" />
+        <span asp-validation-for="Transaction.Documentation" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Transaction.DeliveryMethod" class="control-label">Способ доставки</label>
+        <input asp-for="Transaction.DeliveryMethod" class="form-control" />
+        <span asp-validation-for="Transaction.DeliveryMethod" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Transaction.TransportCompany" class="control-label">Транспортная компания</label>
+        <input asp-for="Transaction.TransportCompany" class="form-control" />
+        <span asp-validation-for="Transaction.TransportCompany" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Transaction.Participants" class="control-label">Участники</label>
+        <input asp-for="Transaction.Participants" class="form-control" />
+        <span asp-validation-for="Transaction.Participants" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <input type="submit" value="Добавить" class="btn btn-primary" />
+    </div>
+</form>
+
+<a href="/Blockchain" class="btn btn-secondary">Назад к цепочке блоков</a>
